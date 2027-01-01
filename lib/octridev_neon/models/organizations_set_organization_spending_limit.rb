@@ -9,8 +9,7 @@ module OctridevNeon
       spending_limit_cents: 'spending_limit_cents'
     }.freeze
     REQUIRED_FIELDS = %i[spending_limit_cents].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Monthly spending cap in cents. Must be positive. To remove
@@ -50,8 +49,7 @@ module OctridevNeon
     REQUIRED_FIELDS = %i[
       vpc_endpoint_id label state num_restricted_projects example_restricted_projects
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Cloud provider identifier for the VPC endpoint.
@@ -90,6 +88,7 @@ module OctridevNeon
 
   class VPCEndpointsWithRegionResponse
     include ::Enumerable
+
     FIELDS = {
       endpoints: 'endpoints'
     }.freeze
@@ -135,8 +134,7 @@ module OctridevNeon
       region_id: 'region_id'
     }.freeze
     REQUIRED_FIELDS = %i[vpc_endpoint_id label region_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Cloud provider identifier for the VPC endpoint.

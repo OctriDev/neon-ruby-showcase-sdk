@@ -376,8 +376,7 @@ module OctridevNeon
       count: 'count'
     }.freeze
     REQUIRED_FIELDS = %i[count].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Total number of branches in the project.
@@ -534,8 +533,7 @@ module OctridevNeon
       diff: 'diff'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Unified diff of the SQL schema changes between the compared
@@ -568,8 +566,7 @@ module OctridevNeon
       generated: 'generated'
     }.freeze
     REQUIRED_FIELDS = %i[name type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the column.
@@ -608,8 +605,7 @@ module OctridevNeon
       columns: 'columns'
     }.freeze
     REQUIRED_FIELDS = %i[schema table columns].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Schema of the referenced table

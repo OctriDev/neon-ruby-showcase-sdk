@@ -18,9 +18,9 @@ module OctridevNeon
     SCALE_V3 = 'scale_v3'
     BUSINESS = 'business'
     VERCEL_PG_LEGACY = 'vercel_pg_legacy'
-    VALUES = [
-      'UNKNOWN', 'direct_sales', 'direct_sales_v3', 'aws_marketplace', 'free_v2', 'free_v3', 'build',
-      'launch', 'launch_v3', 'scale', 'scale_v3', 'business', 'vercel_pg_legacy'
+    VALUES = %w[
+      UNKNOWN direct_sales direct_sales_v3 aws_marketplace free_v2 free_v3 build
+      launch launch_v3 scale scale_v3 business vercel_pg_legacy
     ].freeze
     def self.from_value(value)
       value
@@ -117,6 +117,7 @@ module OctridevNeon
 
   class DatabasesResponse
     include ::Enumerable
+
     FIELDS = {
       databases: 'databases'
     }.freeze
@@ -185,6 +186,7 @@ module OctridevNeon
 
   class EndpointsResponse
     include ::Enumerable
+
     FIELDS = {
       endpoints: 'endpoints'
     }.freeze
@@ -278,8 +280,7 @@ module OctridevNeon
       actual: 'actual'
     }.freeze
     REQUIRED_FIELDS = %i[name expected actual].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Identifier of the unsatisfied limit. Possible values are: -
@@ -443,6 +444,7 @@ module OctridevNeon
   module PgbouncerSettingsData
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item }
     end
   end
@@ -450,6 +452,7 @@ module OctridevNeon
   module PgSettingsData
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item }
     end
   end
@@ -461,8 +464,7 @@ module OctridevNeon
       enabled_libraries: 'enabled_libraries'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] When true, the project's preload libraries include the
@@ -497,8 +499,7 @@ module OctridevNeon
       integration: 'integration'
     }.freeze
     REQUIRED_FIELDS = %i[id integration].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Neon project ID. Use as the `project_id` path parameter
@@ -572,8 +573,7 @@ module OctridevNeon
       allowed_origins: 'allowed_origins'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] The browser origins allowed to connect, each

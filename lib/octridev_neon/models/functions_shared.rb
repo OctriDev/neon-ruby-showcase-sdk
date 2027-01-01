@@ -16,8 +16,7 @@ module OctridevNeon
       status_reason: 'status_reason'
     }.freeze
     REQUIRED_FIELDS = %i[domain entity_type entity_id cname_target].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The registered custom domain (normalized, lowercase).
@@ -82,8 +81,7 @@ module OctridevNeon
       entity_id: 'entity_id'
     }.freeze
     REQUIRED_FIELDS = %i[domain entity_type entity_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The custom domain to register (for example
@@ -214,8 +212,7 @@ module OctridevNeon
       cron: 'cron'
     }.freeze
     REQUIRED_FIELDS = %i[cron].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Numeric five-field cron expression (minute through
@@ -250,8 +247,7 @@ module OctridevNeon
       prefix: 'prefix'
     }.freeze
     REQUIRED_FIELDS = %i[bucket_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The exact object-storage bucket name to watch.
@@ -283,6 +279,7 @@ module OctridevNeon
 
   class ListFunctionsCustomDomainsResponse
     include ::Enumerable
+
     FIELDS = {
       custom_domains: 'custom_domains',
       pagination: 'pagination'
@@ -332,6 +329,7 @@ module OctridevNeon
 
   class ListFunctionsResponse
     include ::Enumerable
+
     FIELDS = {
       functions: 'functions',
       pagination: 'pagination'
@@ -498,7 +496,7 @@ module OctridevNeon
     BUILDING = 'building'
     COMPLETED = 'completed'
     FAILED = 'failed'
-    VALUES = ['pending', 'building', 'completed', 'failed'].freeze
+    VALUES = %w[pending building completed failed].freeze
     def self.from_value(value)
       value
     end
@@ -605,8 +603,7 @@ module OctridevNeon
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[name].freeze
 
     # @return [String] New display name for the function. `null` clears the

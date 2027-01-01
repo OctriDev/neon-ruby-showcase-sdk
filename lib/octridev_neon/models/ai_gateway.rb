@@ -10,8 +10,7 @@ module OctridevNeon
       base_url: 'base_url'
     }.freeze
     REQUIRED_FIELDS = %i[enabled base_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Always `true` in 200 responses. Present for forward
@@ -82,7 +81,7 @@ module OctridevNeon
   module BranchAiGatewayNotEnabledReason
     AI_GATEWAY_UNAVAILABLE = 'ai_gateway_unavailable'
     BRANCH_NOT_FOUND = 'branch_not_found'
-    VALUES = ['ai_gateway_unavailable', 'branch_not_found'].freeze
+    VALUES = %w[ai_gateway_unavailable branch_not_found].freeze
     def self.from_value(value)
       value
     end

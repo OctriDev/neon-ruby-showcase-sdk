@@ -232,10 +232,13 @@ module OctridevNeon
             )
             items = SdkClient.page_value(page, :objects) || []
             break if items.empty?
+
             items.each { |item| y << item }
             break unless page.is_truncated
+
             next_cursor = SdkClient.page_value(page, :next_cursor)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -267,10 +270,12 @@ module OctridevNeon
             )
             items = SdkClient.page_value(page, :objects) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_cursor)
             has_more = page.is_truncated && !next_cursor.nil?
             y << ListBucketsObjectsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -468,7 +473,7 @@ module OctridevNeon
         Validation.validate_length('object_key', object_key, min: 1, max: 1024)
 
         Validation.if_given(expires_in_seconds) do
-          Validation.validate_range('expires_in_seconds', expires_in_seconds, min: 1, max: 604800)
+          Validation.validate_range('expires_in_seconds', expires_in_seconds, min: 1, max: 604_800)
         end
 
         SdkClient.request(

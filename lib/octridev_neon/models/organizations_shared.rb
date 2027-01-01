@@ -59,6 +59,7 @@ module OctridevNeon
 
   class ListOrganizationsMembersResponse
     include ::Enumerable
+
     FIELDS = {
       members: 'members',
       pagination: 'pagination'
@@ -113,7 +114,7 @@ module OctridevNeon
     EMAIL = 'email'
     ROLE = 'role'
     JOINED_AT = 'joined_at'
-    VALUES = ['email', 'role', 'joined_at'].freeze
+    VALUES = %w[email role joined_at].freeze
     def self.from_value(value)
       value
     end
@@ -176,7 +177,7 @@ module OctridevNeon
     EDITOR = 'editor'
     VIEWER = 'viewer'
     COLLABORATOR = 'collaborator'
-    VALUES = ['admin', 'member', 'editor', 'viewer', 'collaborator'].freeze
+    VALUES = %w[admin member editor viewer collaborator].freeze
     def self.from_value(value)
       value
     end
@@ -262,6 +263,7 @@ module OctridevNeon
 
   class OrganizationInvitationsResponse
     include ::Enumerable
+
     FIELDS = {
       invitations: 'invitations'
     }.freeze
@@ -452,8 +454,7 @@ module OctridevNeon
       project_id: 'project_id'
     }.freeze
     REQUIRED_FIELDS = %i[key_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A user-specified API key name. This value is required when
@@ -642,8 +643,7 @@ module OctridevNeon
       spending_limit_cents: 'spending_limit_cents'
     }.freeze
     REQUIRED_FIELDS = %i[spending_limit_cents].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[spending_limit_cents].freeze
 
     # @return [Integer] Monthly spending cap in cents. `null` indicates that no

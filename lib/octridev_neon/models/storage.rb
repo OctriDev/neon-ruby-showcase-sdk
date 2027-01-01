@@ -12,8 +12,7 @@ module OctridevNeon
       force_path_style: 'force_path_style'
     }.freeze
     REQUIRED_FIELDS = %i[enabled s3_endpoint region force_path_style].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Always `true` in 200 responses. Present for forward
@@ -100,8 +99,8 @@ module OctridevNeon
     REGION_UNAVAILABLE = 'region_unavailable'
     BRANCH_DIRECTORY_MISSING = 'branch_directory_missing'
     BRANCH_NOT_FOUND = 'branch_not_found'
-    VALUES = [
-      'org_not_entitled', 'region_unavailable', 'branch_directory_missing', 'branch_not_found'
+    VALUES = %w[
+      org_not_entitled region_unavailable branch_directory_missing branch_not_found
     ].freeze
     def self.from_value(value)
       value

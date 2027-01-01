@@ -8,7 +8,7 @@ module OctridevNeon
     HOURLY = 'hourly'
     DAILY = 'daily'
     MONTHLY = 'monthly'
-    VALUES = ['hourly', 'daily', 'monthly'].freeze
+    VALUES = %w[hourly daily monthly].freeze
     def self.from_value(value)
       value
     end
@@ -446,6 +446,7 @@ module OctridevNeon
   module ConsumptionHistoryQueryMetrics
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| item }
     end
   end
@@ -456,8 +457,7 @@ module OctridevNeon
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[metric_name value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the consumption metric, such as compute_time or
@@ -486,6 +486,7 @@ module OctridevNeon
 
   class GetConsumptionHistoryPerBranchV2Response
     include ::Enumerable
+
     FIELDS = {
       branches: 'branches',
       pagination: 'pagination'
@@ -534,6 +535,7 @@ module OctridevNeon
 
   class GetConsumptionHistoryPerProjectResponse
     include ::Enumerable
+
     FIELDS = {
       projects: 'projects',
       pagination: 'pagination'
@@ -582,6 +584,7 @@ module OctridevNeon
 
   class GetConsumptionHistoryPerProjectV2Response
     include ::Enumerable
+
     FIELDS = {
       projects: 'projects',
       pagination: 'pagination'

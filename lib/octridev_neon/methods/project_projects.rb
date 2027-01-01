@@ -91,7 +91,7 @@ module OctridevNeon
 
         Validation.if_given(org_id) { Validation.validate_pattern('org_id', org_id, '^[a-z0-9-]{1,60}$') }
 
-        Validation.if_given(timeout) { Validation.validate_range('timeout', timeout, min: 100, max: 30000) }
+        Validation.if_given(timeout) { Validation.validate_range('timeout', timeout, min: 100, max: 30_000) }
 
         SdkClient.request(
           'GET',
@@ -167,7 +167,7 @@ module OctridevNeon
       )
         Validation.if_given(limit) { Validation.validate_range('limit', limit, min: 1, max: 400) }
 
-        Validation.if_given(timeout) { Validation.validate_range('timeout', timeout, min: 100, max: 30000) }
+        Validation.if_given(timeout) { Validation.validate_range('timeout', timeout, min: 100, max: 30_000) }
 
         SdkClient.request(
           'GET',

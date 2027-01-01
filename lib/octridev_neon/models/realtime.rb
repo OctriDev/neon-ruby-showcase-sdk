@@ -6,6 +6,7 @@
 module OctridevNeon
   class Realtime
     include ::Enumerable
+
     FIELDS = {
       enabled: 'enabled',
       pending: 'pending',
@@ -14,8 +15,7 @@ module OctridevNeon
       allowed_origins: 'allowed_origins'
     }.freeze
     REQUIRED_FIELDS = %i[enabled pending].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :invocation_url, :revision, :allowed_origins
@@ -54,8 +54,7 @@ module OctridevNeon
       pending: 'pending'
     }.freeze
     REQUIRED_FIELDS = %i[secret pending].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The key the application backend issues Realtime tokens

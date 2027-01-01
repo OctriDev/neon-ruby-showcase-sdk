@@ -10,8 +10,7 @@ module OctridevNeon
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Email address of the new Neon Auth user to create.
@@ -81,6 +80,7 @@ module OctridevNeon
 
   class ListNeonAuthOAuthClientsResponse
     include ::Enumerable
+
     FIELDS = {
       clients: 'clients'
     }.freeze
@@ -124,8 +124,7 @@ module OctridevNeon
       allow_localhost: 'allow_localhost'
     }.freeze
     REQUIRED_FIELDS = %i[allow_localhost].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether to allow localhost connections
@@ -154,8 +153,7 @@ module OctridevNeon
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The application name used in auth emails and
@@ -185,8 +183,7 @@ module OctridevNeon
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The application name used in auth emails and
@@ -332,7 +329,7 @@ module OctridevNeon
   module NeonAuthEmailVerificationMethod
     LINK = 'link'
     OTP = 'otp'
-    VALUES = ['link', 'otp'].freeze
+    VALUES = %w[link otp].freeze
     def self.from_value(value)
       value
     end
@@ -345,8 +342,7 @@ module OctridevNeon
       disable_sign_up: 'disable_sign_up'
     }.freeze
     REQUIRED_FIELDS = %i[enabled expires_in disable_sign_up].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether the magic link plugin is enabled.
@@ -381,8 +377,7 @@ module OctridevNeon
       disable_sign_up: 'disable_sign_up'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether to enable the magic link plugin.
@@ -584,8 +579,7 @@ module OctridevNeon
       client_secret: 'client_secret'
     }.freeze
     REQUIRED_FIELDS = %i[client_id client_secret].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The OAuth client ID.
@@ -614,7 +608,7 @@ module OctridevNeon
   module NeonAuthOAuthClientType
     CONFIDENTIAL = 'confidential'
     PUBLIC = 'public'
-    VALUES = ['confidential', 'public'].freeze
+    VALUES = %w[confidential public].freeze
     def self.from_value(value)
       value
     end
@@ -630,8 +624,7 @@ module OctridevNeon
       resources: 'resources'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Display name of the client.

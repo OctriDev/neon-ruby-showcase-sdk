@@ -12,12 +12,12 @@ module OctridevNeon
 
   class ProjectBranchLogFieldsResponse
     include ::Enumerable
+
     FIELDS = {
       fields: 'fields'
     }.freeze
     REQUIRED_FIELDS = %i[fields].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Log field names observed on this branch, each
@@ -51,13 +51,13 @@ module OctridevNeon
 
   class ProjectBranchLogFieldValuesResponse
     include ::Enumerable
+
     FIELDS = {
       values: 'values',
       is_truncated: 'is_truncated'
     }.freeze
     REQUIRED_FIELDS = %i[values is_truncated].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :values
@@ -170,7 +170,7 @@ module OctridevNeon
     WARN = 'warn'
     ERROR = 'error'
     FATAL = 'fatal'
-    VALUES = ['trace', 'debug', 'info', 'warn', 'error', 'fatal'].freeze
+    VALUES = %w[trace debug info warn error fatal].freeze
     def self.from_value(value)
       value
     end
@@ -227,9 +227,9 @@ module OctridevNeon
     UNKNOWN_FIELD = 'unknown_field'
     INVALID_LOGQL = 'invalid_logql'
     CONFLICTING_FILTERS = 'conflicting_filters'
-    VALUES = [
-      'time_range_too_large', 'invalid_time_range', 'conflicting_time_range', 'invalid_cursor',
-      'unknown_field', 'invalid_logql', 'conflicting_filters'
+    VALUES = %w[
+      time_range_too_large invalid_time_range conflicting_time_range invalid_cursor
+      unknown_field invalid_logql conflicting_filters
     ].freeze
     def self.from_value(value)
       value
@@ -279,7 +279,7 @@ module OctridevNeon
   module ProjectBranchLogsNotAvailableReason
     BRANCH_NOT_FOUND = 'branch_not_found'
     TELEMETRY_NOT_ENABLED = 'telemetry_not_enabled'
-    VALUES = ['branch_not_found', 'telemetry_not_enabled'].freeze
+    VALUES = %w[branch_not_found telemetry_not_enabled].freeze
     def self.from_value(value)
       value
     end
@@ -289,7 +289,7 @@ module OctridevNeon
     FUNCTION = 'function'
     STORAGE = 'storage'
     PG_ENDPOINT = 'pg_endpoint'
-    VALUES = ['function', 'storage', 'pg_endpoint'].freeze
+    VALUES = %w[function storage pg_endpoint].freeze
     def self.from_value(value)
       value
     end
@@ -408,7 +408,7 @@ module OctridevNeon
   module ProjectBranchLogsQueryRequestSortOrder
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end

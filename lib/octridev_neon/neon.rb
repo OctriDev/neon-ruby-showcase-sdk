@@ -3965,9 +3965,26 @@ module OctridevNeon
   end
 
   class Neon
-    attr_reader :project, :api_key, :operation, :data_api, :auth_legacy, :auth, :branch, :realtime,
-                :endpoint, :consumption, :organizations, :region, :users, :snapshot, :buckets,
-                :storage, :ai_gateway, :logs, :credentials, :functions
+    attr_reader :project,
+                :api_key,
+                :operation,
+                :data_api,
+                :auth_legacy,
+                :auth,
+                :branch,
+                :realtime,
+                :endpoint,
+                :consumption,
+                :organizations,
+                :region,
+                :users,
+                :snapshot,
+                :buckets,
+                :storage,
+                :ai_gateway,
+                :logs,
+                :credentials,
+                :functions
 
     SUB_NAMESPACES = {
       project: ProjectNamespace,

@@ -99,7 +99,7 @@ module OctridevNeon
     ORG_ROLE_DEFAULT = 'org_role_default'
     ORG_ADMIN_OVERRIDE = 'org_admin_override'
     UNASSIGNED = 'unassigned'
-    VALUES = ['explicit', 'org_role_default', 'org_admin_override', 'unassigned'].freeze
+    VALUES = %w[explicit org_role_default org_admin_override unassigned].freeze
     def self.from_value(value)
       value
     end
@@ -111,7 +111,7 @@ module OctridevNeon
     EDITOR = 'editor'
     VIEWER = 'viewer'
     COLLABORATOR = 'collaborator'
-    VALUES = ['admin', 'member', 'editor', 'viewer', 'collaborator'].freeze
+    VALUES = %w[admin member editor viewer collaborator].freeze
     def self.from_value(value)
       value
     end
@@ -210,6 +210,7 @@ module OctridevNeon
 
   class ProjectMembers
     include ::Enumerable
+
     FIELDS = {
       project_members: 'project_members',
       pagination: 'pagination'
@@ -348,7 +349,7 @@ module OctridevNeon
     VIEWER = 'VIEWER'
     EDITOR = 'EDITOR'
     ADMIN = 'ADMIN'
-    VALUES = ['VIEWER', 'EDITOR', 'ADMIN'].freeze
+    VALUES = %w[VIEWER EDITOR ADMIN].freeze
     def self.from_value(value)
       value
     end
@@ -356,6 +357,7 @@ module OctridevNeon
 
   class ProjectPermissions
     include ::Enumerable
+
     FIELDS = {
       project_permissions: 'project_permissions'
     }.freeze
@@ -408,8 +410,7 @@ module OctridevNeon
       logical_size_bytes: 'logical_size_bytes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The total amount of wall-clock time allowed to be spent by
@@ -529,7 +530,7 @@ module OctridevNeon
     VIEWER = 'viewer'
     EDITOR = 'editor'
     ADMIN = 'admin'
-    VALUES = ['viewer', 'editor', 'admin'].freeze
+    VALUES = %w[viewer editor admin].freeze
     def self.from_value(value)
       value
     end

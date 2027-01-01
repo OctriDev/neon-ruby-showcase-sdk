@@ -229,7 +229,7 @@ module OctridevNeon
     INIT = 'init'
     ACTIVE = 'active'
     IDLE = 'idle'
-    VALUES = ['init', 'active', 'idle'].freeze
+    VALUES = %w[init active idle].freeze
     def self.from_value(value)
       value
     end
@@ -238,7 +238,7 @@ module OctridevNeon
   module EndpointType
     READ_ONLY = 'read_only'
     READ_WRITE = 'read_write'
-    VALUES = ['read_only', 'read_write'].freeze
+    VALUES = %w[read_only read_write].freeze
     def self.from_value(value)
       value
     end

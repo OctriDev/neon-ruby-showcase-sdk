@@ -7,7 +7,7 @@ module OctridevNeon
   module AdvisorCategory
     SECURITY = 'SECURITY'
     PERFORMANCE = 'PERFORMANCE'
-    VALUES = ['SECURITY', 'PERFORMANCE'].freeze
+    VALUES = %w[SECURITY PERFORMANCE].freeze
     def self.from_value(value)
       value
     end
@@ -82,7 +82,7 @@ module OctridevNeon
   module AdvisorIssueFacing
     EXTERNAL = 'EXTERNAL'
     INTERNAL = 'INTERNAL'
-    VALUES = ['EXTERNAL', 'INTERNAL'].freeze
+    VALUES = %w[EXTERNAL INTERNAL].freeze
     def self.from_value(value)
       value
     end

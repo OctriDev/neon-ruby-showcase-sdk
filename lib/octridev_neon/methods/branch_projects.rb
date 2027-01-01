@@ -93,7 +93,7 @@ module OctridevNeon
       )
         Validation.validate_pattern('project_id', project_id, '^[a-z0-9-]{1,60}$')
 
-        Validation.if_given(limit) { Validation.validate_range('limit', limit, min: 1, max: 10000) }
+        Validation.if_given(limit) { Validation.validate_range('limit', limit, min: 1, max: 10_000) }
 
         SdkClient.request(
           'GET',

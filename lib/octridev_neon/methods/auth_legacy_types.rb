@@ -11,8 +11,7 @@ module OctridevNeon
           delete_data: 'delete_data'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] If true, deletes the `neon_auth` schema from the database

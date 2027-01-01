@@ -6,6 +6,7 @@
 module OctridevNeon
   class ListOperationResponse
     include ::Enumerable
+
     FIELDS = {
       operations: 'operations',
       pagination: 'pagination'

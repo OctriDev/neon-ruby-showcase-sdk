@@ -6,6 +6,7 @@
 module OctridevNeon
   class AvailablePreloadLibraries
     include ::Enumerable
+
     FIELDS = {
       libraries: 'libraries'
     }.freeze
@@ -54,8 +55,7 @@ module OctridevNeon
       version: 'version'
     }.freeze
     REQUIRED_FIELDS = %i[library_name description is_default is_experimental version].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the Postgres shared preload library as it appears

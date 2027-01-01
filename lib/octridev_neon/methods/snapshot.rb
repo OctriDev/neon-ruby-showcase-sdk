@@ -44,6 +44,7 @@ module OctridevNeon
 
       class ListSnapshotsResponse
         include ::Enumerable
+
         FIELDS = {
           snapshots: 'snapshots'
         }.freeze
@@ -119,8 +120,7 @@ module OctridevNeon
           finalize_restore: 'finalize_restore'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A name for the newly restored branch. If not provided, the

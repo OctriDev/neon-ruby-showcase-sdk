@@ -315,8 +315,7 @@ module OctridevNeon
       owner_name: 'owner_name'
     }.freeze
     REQUIRED_FIELDS = %i[name owner_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the database to create.
@@ -454,8 +453,7 @@ module OctridevNeon
       owner_name: 'owner_name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the database to update.
@@ -557,6 +555,7 @@ module OctridevNeon
 
   class ListBranchResponse
     include ::Enumerable
+
     FIELDS = {
       branches: 'branches',
       annotations: 'annotations',
@@ -617,7 +616,7 @@ module OctridevNeon
     NAME = 'name'
     CREATED_AT = 'created_at'
     UPDATED_AT = 'updated_at'
-    VALUES = ['name', 'created_at', 'updated_at'].freeze
+    VALUES = %w[name created_at updated_at].freeze
     def self.from_value(value)
       value
     end
@@ -633,8 +632,7 @@ module OctridevNeon
       masking_value: 'masking_value'
     }.freeze
     REQUIRED_FIELDS = %i[database_name schema_name table_name column_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the database containing the table to be masked

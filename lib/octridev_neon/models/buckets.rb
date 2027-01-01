@@ -52,7 +52,7 @@ module OctridevNeon
   module BucketAccessLevel
     PRIVATE = 'private'
     PUBLIC_READ = 'public_read'
-    VALUES = ['private', 'public_read'].freeze
+    VALUES = %w[private public_read].freeze
     def self.from_value(value)
       value
     end
@@ -99,7 +99,7 @@ module OctridevNeon
   module BucketCreateRequestAccessLevel
     PRIVATE = 'private'
     PUBLIC_READ = 'public_read'
-    VALUES = ['private', 'public_read'].freeze
+    VALUES = %w[private public_read].freeze
     def self.from_value(value)
       value
     end
@@ -150,8 +150,7 @@ module OctridevNeon
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = %i[deleted].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of objects soft-deleted under the prefix. 0
@@ -178,6 +177,7 @@ module OctridevNeon
 
   class BucketObjectsListResponse
     include ::Enumerable
+
     FIELDS = {
       folders: 'folders',
       objects: 'objects',
@@ -264,6 +264,7 @@ module OctridevNeon
 
   class BucketsListResponse
     include ::Enumerable
+
     FIELDS = {
       buckets: 'buckets'
     }.freeze
@@ -349,7 +350,7 @@ module OctridevNeon
   module PresignRequestOperation
     UPLOAD = 'upload'
     DOWNLOAD = 'download'
-    VALUES = ['upload', 'download'].freeze
+    VALUES = %w[upload download].freeze
     def self.from_value(value)
       value
     end

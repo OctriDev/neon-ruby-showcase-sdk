@@ -9,8 +9,7 @@ module OctridevNeon
       allow_localhost: 'allow_localhost'
     }.freeze
     REQUIRED_FIELDS = %i[allow_localhost].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether to allow localhost connections
@@ -39,8 +38,7 @@ module OctridevNeon
       roles: 'roles'
     }.freeze
     REQUIRED_FIELDS = %i[roles].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Roles to assign to the user in the Neon Auth
@@ -71,8 +69,7 @@ module OctridevNeon
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] ID of the updated user

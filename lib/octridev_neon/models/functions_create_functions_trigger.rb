@@ -7,6 +7,7 @@ module OctridevNeon
   # A branch-effective schedule trigger for a Function.
   class ScheduleTrigger
     include Trigger
+
     FIELDS = {
       type: 'type',
       trigger_id: 'trigger_id',
@@ -89,6 +90,7 @@ module OctridevNeon
 
   class ScheduleTriggerCreateRequest
     include TriggerCreateRequest
+
     FIELDS = {
       type: 'type',
       function_slug: 'function_slug',
@@ -157,6 +159,7 @@ module OctridevNeon
 
   class ScheduleTriggerUpdateRequest
     include TriggerUpdateRequest
+
     FIELDS = {
       type: 'type',
       function_slug: 'function_slug',
@@ -224,6 +227,7 @@ module OctridevNeon
   # matching its exact bucket and optional object-key prefix.
   class StorageObjectCreatedTrigger
     include Trigger
+
     FIELDS = {
       type: 'type',
       trigger_id: 'trigger_id',
@@ -309,6 +313,7 @@ module OctridevNeon
 
   class StorageObjectCreatedTriggerCreateRequest
     include TriggerCreateRequest
+
     FIELDS = {
       type: 'type',
       function_slug: 'function_slug',
@@ -381,6 +386,7 @@ module OctridevNeon
 
   class StorageObjectCreatedTriggerUpdateRequest
     include TriggerUpdateRequest
+
     FIELDS = {
       type: 'type',
       function_slug: 'function_slug',
@@ -454,6 +460,7 @@ module OctridevNeon
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -471,6 +478,7 @@ module OctridevNeon
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -526,6 +534,7 @@ module OctridevNeon
 
   class TriggersListResponse
     include ::Enumerable
+
     FIELDS = {
       triggers: 'triggers'
     }.freeze
@@ -570,6 +579,7 @@ module OctridevNeon
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 

@@ -10,8 +10,7 @@ module OctridevNeon
       label: 'label'
     }.freeze
     REQUIRED_FIELDS = %i[vpc_endpoint_id label].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Cloud provider identifier for the VPC endpoint.
@@ -42,8 +41,7 @@ module OctridevNeon
       label: 'label'
     }.freeze
     REQUIRED_FIELDS = %i[label].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Human-readable name for the VPC endpoint assignment, used

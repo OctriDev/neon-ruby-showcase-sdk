@@ -17,8 +17,7 @@ module OctridevNeon
       sort_order: 'sort_order'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Cursor for the next page of results. Pass it as the

@@ -7,12 +7,16 @@
 module OctridevNeon
   module NeonAuthEmailServerConfig
   end
+
   module NeonAuthEmailServerConfigResponse
   end
+
   module Trigger
   end
+
   module TriggerCreateRequest
   end
+
   module TriggerUpdateRequest
   end
 end

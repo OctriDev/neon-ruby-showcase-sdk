@@ -142,8 +142,14 @@ module OctridevNeon
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :token_id_short, :scopes, :branch_id, :principal_type, :function_id, :created_at,
-                :last_used_at, :revoked_at
+    attr_reader :token_id_short,
+                :scopes,
+                :branch_id,
+                :principal_type,
+                :function_id,
+                :created_at,
+                :last_used_at,
+                :revoked_at
     # @return [String] Opaque credential id (e.g. nak_live_<32hex>).
     attr_reader :token_id
     # @return [String] Customer-supplied label; absent when not provided at
@@ -196,8 +202,7 @@ module OctridevNeon
       s3_secret_access_key: 's3_secret_access_key'
     }.freeze
     REQUIRED_FIELDS = %i[token_id api_token s3_secret_access_key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Opaque credential id (e.g. nak_live_<32hex>).
@@ -241,6 +246,7 @@ module OctridevNeon
 
   class ListCredentialsResponse
     include ::Enumerable
+
     FIELDS = {
       credentials: 'credentials'
     }.freeze

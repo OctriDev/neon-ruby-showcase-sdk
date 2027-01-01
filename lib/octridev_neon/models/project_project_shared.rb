@@ -216,7 +216,7 @@ module OctridevNeon
     BASE = 'base'
     EXTENDED = 'extended'
     FULL = 'full'
-    VALUES = ['base', 'extended', 'full'].freeze
+    VALUES = %w[base extended full].freeze
     def self.from_value(value)
       value
     end
@@ -420,6 +420,7 @@ module OctridevNeon
   # The list of configured JWKS definitions for a project
   class ProjectJWKSResponse
     include ::Enumerable
+
     FIELDS = {
       jwks: 'jwks'
     }.freeze

@@ -6,6 +6,7 @@
 module OctridevNeon
   class RolesResponse
     include ::Enumerable
+
     FIELDS = {
       roles: 'roles'
     }.freeze
@@ -48,6 +49,7 @@ module OctridevNeon
   class SharedEmailServer
     include NeonAuthEmailServerConfig
     include NeonAuthEmailServerConfigResponse
+
     FIELDS = {
       sender_email: 'sender_email',
       sender_name: 'sender_name',
@@ -108,8 +110,7 @@ module OctridevNeon
       project_ids: 'project_ids'
     }.freeze
     REQUIRED_FIELDS = %i[destination_org_id project_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The destination organization identifier
@@ -138,6 +139,7 @@ module OctridevNeon
 
   class VPCEndpointsResponse
     include ::Enumerable
+
     FIELDS = {
       endpoints: 'endpoints'
     }.freeze

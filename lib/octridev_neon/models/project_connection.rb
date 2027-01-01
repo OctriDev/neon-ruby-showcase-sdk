@@ -9,8 +9,7 @@ module OctridevNeon
       uri: 'uri'
     }.freeze
     REQUIRED_FIELDS = %i[uri].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The connection URI.

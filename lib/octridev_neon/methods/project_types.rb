@@ -8,6 +8,7 @@ module OctridevNeon
     module Project
       class GetProjectAdvisorSecurityIssuesResponse
         include ::Enumerable
+
         FIELDS = {
           issues: 'issues'
         }.freeze
@@ -49,8 +50,7 @@ module OctridevNeon
           ttl_seconds: 'ttl_seconds'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] Number of seconds the transfer request stays valid before
@@ -80,8 +80,7 @@ module OctridevNeon
           org_id: 'org_id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The Neon organization ID to transfer the project to. If not

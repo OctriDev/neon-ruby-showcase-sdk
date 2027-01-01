@@ -144,8 +144,7 @@ module OctridevNeon
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Name for the replaced branch. If omitted, a unique name is

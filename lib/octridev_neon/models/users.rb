@@ -53,7 +53,7 @@ module OctridevNeon
     API_KEY_USER = 'api_key_user'
     API_KEY_ORG = 'api_key_org'
     OAUTH = 'oauth'
-    VALUES = ['keycloak', 'session_cookie', 'api_key_user', 'api_key_org', 'oauth'].freeze
+    VALUES = %w[keycloak session_cookie api_key_user api_key_org oauth].freeze
     def self.from_value(value)
       value
     end
@@ -182,7 +182,7 @@ module OctridevNeon
     SUSPENDED = 'suspended'
     DEACTIVATED = 'deactivated'
     DELETED = 'deleted'
-    VALUES = ['UNKNOWN', 'active', 'suspended', 'deactivated', 'deleted'].freeze
+    VALUES = %w[UNKNOWN active suspended deactivated deleted].freeze
     def self.from_value(value)
       value
     end
@@ -200,9 +200,9 @@ module OctridevNeon
     TRIAL = 'trial'
     SPONSORSHIP = 'sponsorship'
     SHARED_PAYMENT_TOKEN = 'shared_payment_token'
-    VALUES = [
-      'UNKNOWN', 'none', 'stripe', 'direct_payment', 'aws_mp', 'azure_mp', 'vercel_mp', 'staff',
-      'trial', 'sponsorship', 'shared_payment_token'
+    VALUES = %w[
+      UNKNOWN none stripe direct_payment aws_mp azure_mp vercel_mp staff
+      trial sponsorship shared_payment_token
     ].freeze
     def self.from_value(value)
       value
@@ -349,7 +349,7 @@ module OctridevNeon
     MICROSOFTV2 = 'microsoftv2'
     VERCELMP = 'vercelmp'
     KEYCLOAK = 'keycloak'
-    VALUES = ['github', 'google', 'hasura', 'microsoft', 'microsoftv2', 'vercelmp', 'keycloak'].freeze
+    VALUES = %w[github google hasura microsoft microsoftv2 vercelmp keycloak].freeze
     def self.from_value(value)
       value
     end
@@ -357,6 +357,7 @@ module OctridevNeon
 
   class OrganizationsResponse
     include ::Enumerable
+
     FIELDS = {
       organizations: 'organizations'
     }.freeze
@@ -483,7 +484,7 @@ module OctridevNeon
     UNIONPAY = 'unionpay'
     UNKNOWN = 'unknown'
     VISA = 'visa'
-    VALUES = ['amex', 'diners', 'discover', 'jcb', 'mastercard', 'unionpay', 'unknown', 'visa'].freeze
+    VALUES = %w[amex diners discover jcb mastercard unionpay unknown visa].freeze
     def self.from_value(value)
       value
     end
@@ -532,8 +533,7 @@ module OctridevNeon
       minor: 'minor'
     }.freeze
     REQUIRED_FIELDS = %i[major minor].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :major, :minor

@@ -6,6 +6,7 @@
 module OctridevNeon
   class StandardEmailServer
     include NeonAuthEmailServerConfig
+
     FIELDS = {
       host: 'host',
       port: 'port',
@@ -69,6 +70,7 @@ module OctridevNeon
 
   class StandardEmailServerResponse
     include NeonAuthEmailServerConfigResponse
+
     FIELDS = {
       host: 'host',
       port: 'port',

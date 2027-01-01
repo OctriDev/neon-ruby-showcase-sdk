@@ -73,7 +73,7 @@ module OctridevNeon
   module DataAPICreateRequestAuthProvider
     NEON_AUTH = 'neon_auth'
     EXTERNAL = 'external'
-    VALUES = ['neon_auth', 'external'].freeze
+    VALUES = %w[neon_auth external].freeze
     def self.from_value(value)
       value
     end
@@ -85,8 +85,7 @@ module OctridevNeon
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URL of the created Data API endpoint.
@@ -176,8 +175,7 @@ module OctridevNeon
       server_timing_enabled: 'server_timing_enabled'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Enable aggregates feature

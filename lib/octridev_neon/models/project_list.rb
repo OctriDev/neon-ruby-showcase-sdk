@@ -6,6 +6,7 @@
 module OctridevNeon
   class ListProjectsResponse
     include ::Enumerable
+
     FIELDS = {
       projects: 'projects',
       unavailable_project_ids: 'unavailable_project_ids',
@@ -68,6 +69,7 @@ module OctridevNeon
 
   class ListSharedProjectsResponse
     include ::Enumerable
+
     FIELDS = {
       projects: 'projects',
       unavailable_project_ids: 'unavailable_project_ids',

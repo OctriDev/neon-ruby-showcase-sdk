@@ -164,8 +164,7 @@ module OctridevNeon
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] ID of newly created user
@@ -194,8 +193,7 @@ module OctridevNeon
       domain: 'domain'
     }.freeze
     REQUIRED_FIELDS = %i[domain].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URI to remove from the redirect URI whitelist.
@@ -267,6 +265,7 @@ module OctridevNeon
   module NeonAuthEmailServerConfig
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'standard' => StandardEmailServer, 'shared' => SharedEmailServer }
       type = mapping[hash['type']]
       return type.from_hash(hash) if type
@@ -284,6 +283,7 @@ module OctridevNeon
   module NeonAuthEmailServerConfigResponse
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'standard' => StandardEmailServerResponse, 'shared' => SharedEmailServer }
       type = mapping[hash['type']]
       return type.from_hash(hash) if type
@@ -435,7 +435,7 @@ module OctridevNeon
     GITHUB = 'github'
     MICROSOFT = 'microsoft'
     VERCEL = 'vercel'
-    VALUES = ['google', 'github', 'microsoft', 'vercel'].freeze
+    VALUES = %w[google github microsoft vercel].freeze
     def self.from_value(value)
       value
     end
@@ -444,7 +444,7 @@ module OctridevNeon
   module NeonAuthOauthProviderType
     STANDARD = 'standard'
     SHARED = 'shared'
-    VALUES = ['standard', 'shared'].freeze
+    VALUES = %w[standard shared].freeze
     def self.from_value(value)
       value
     end
@@ -453,7 +453,7 @@ module OctridevNeon
   module NeonAuthProviderProjectOwnedBy
     USER = 'user'
     NEON = 'neon'
-    VALUES = ['user', 'neon'].freeze
+    VALUES = %w[user neon].freeze
     def self.from_value(value)
       value
     end
@@ -462,7 +462,7 @@ module OctridevNeon
   module NeonAuthProviderProjectTransferStatus
     INITIATED = 'initiated'
     FINISHED = 'finished'
-    VALUES = ['initiated', 'finished'].freeze
+    VALUES = %w[initiated finished].freeze
     def self.from_value(value)
       value
     end
@@ -510,6 +510,7 @@ module OctridevNeon
 
   class NeonAuthRedirectURIWhitelistResponse
     include ::Enumerable
+
     FIELDS = {
       domains: 'domains'
     }.freeze
@@ -552,7 +553,7 @@ module OctridevNeon
     MOCK = 'mock'
     STACK = 'stack'
     BETTER_AUTH = 'better_auth'
-    VALUES = ['mock', 'stack', 'better_auth'].freeze
+    VALUES = %w[mock stack better_auth].freeze
     def self.from_value(value)
       value
     end
@@ -565,8 +566,7 @@ module OctridevNeon
       microsoft_tenant_id: 'microsoft_tenant_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The OAuth client ID registered with the provider. Omit to

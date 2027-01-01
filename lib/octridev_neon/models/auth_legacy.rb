@@ -6,6 +6,7 @@
 module OctridevNeon
   class ListNeonAuthIntegrationsResponse
     include ::Enumerable
+
     FIELDS = {
       data: 'data'
     }.freeze
@@ -229,8 +230,7 @@ module OctridevNeon
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URL for completing the process of ownership transfer

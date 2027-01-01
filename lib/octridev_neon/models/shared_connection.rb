@@ -55,8 +55,7 @@ module OctridevNeon
       pooler_host: 'pooler_host'
     }.freeze
     REQUIRED_FIELDS = %i[database password role host pooler_host].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the Postgres database used in the connection URI.

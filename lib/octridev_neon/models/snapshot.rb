@@ -6,6 +6,7 @@
 module OctridevNeon
   class BackupSchedule
     include ::Enumerable
+
     FIELDS = {
       schedule: 'schedule'
     }.freeze
@@ -53,8 +54,7 @@ module OctridevNeon
       retention_seconds: 'retention_seconds'
     }.freeze
     REQUIRED_FIELDS = %i[frequency].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] How often to take snapshots. Known values: `daily`,
@@ -183,8 +183,7 @@ module OctridevNeon
       diff_size: 'diff_size'
     }.freeze
     REQUIRED_FIELDS = %i[id name created_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The snapshot ID.

@@ -6,6 +6,7 @@
 module OctridevNeon
   class MaskingRulesResponse
     include ::Enumerable
+
     FIELDS = {
       masking_rules: 'masking_rules'
     }.freeze
@@ -84,8 +85,7 @@ module OctridevNeon
       no_login: 'no_login'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The role name. Cannot exceed 63 bytes in length.
@@ -190,8 +190,7 @@ module OctridevNeon
       password: 'password'
     }.freeze
     REQUIRED_FIELDS = %i[password].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The role password

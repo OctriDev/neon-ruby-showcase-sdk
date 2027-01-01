@@ -6,6 +6,7 @@
 module OctridevNeon
   class NeonAuthOAuthProviderConfig
     include ::Enumerable
+
     FIELDS = {
       enabled: 'enabled',
       login_page: 'login_page',
@@ -120,8 +121,7 @@ module OctridevNeon
       dynamic_registration: 'dynamic_registration'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The MCP server URL that dynamically registered clients are
@@ -158,8 +158,7 @@ module OctridevNeon
       dynamic_registration: 'dynamic_registration'
     }.freeze
     REQUIRED_FIELDS = %i[resource].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The MCP server URL that dynamically registered clients are
@@ -192,8 +191,7 @@ module OctridevNeon
       identifier: 'identifier'
     }.freeze
     REQUIRED_FIELDS = %i[identifier].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Absolute URL identifying a protected resource. Issued
@@ -272,7 +270,7 @@ module OctridevNeon
   module NeonAuthOrganizationConfigCreatorRole
     ADMIN = 'admin'
     OWNER = 'owner'
-    VALUES = ['admin', 'owner'].freeze
+    VALUES = %w[admin owner].freeze
     def self.from_value(value)
       value
     end
@@ -331,7 +329,7 @@ module OctridevNeon
   module NeonAuthOrganizationConfigUpdateCreatorRole
     ADMIN = 'admin'
     OWNER = 'owner'
-    VALUES = ['admin', 'owner'].freeze
+    VALUES = %w[admin owner].freeze
     def self.from_value(value)
       value
     end
@@ -343,8 +341,7 @@ module OctridevNeon
       otp_expires_in: 'otp_expires_in'
     }.freeze
     REQUIRED_FIELDS = %i[enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether the phone number plugin is enabled.
@@ -376,8 +373,7 @@ module OctridevNeon
       otp_expires_in: 'otp_expires_in'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether the phone number plugin is enabled.
@@ -406,6 +402,7 @@ module OctridevNeon
   # Aggregated plugin configurations for Neon Auth
   class NeonAuthPluginConfigs
     include ::Enumerable
+
     FIELDS = {
       organization: 'organization',
       magic_link: 'magic_link',
@@ -495,6 +492,7 @@ module OctridevNeon
 
   class NeonAuthWebhookConfig
     include ::Enumerable
+
     FIELDS = {
       enabled: 'enabled',
       webhook_url: 'webhook_url',
@@ -569,8 +567,7 @@ module OctridevNeon
       recipient_email: 'recipient_email'
     }.freeze
     REQUIRED_FIELDS = %i[recipient_email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The email address to send the test email to.
@@ -605,8 +602,7 @@ module OctridevNeon
       recipient_email: 'recipient_email'
     }.freeze
     REQUIRED_FIELDS = %i[host port username password sender_email sender_name recipient_email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Hostname of the email server.
@@ -650,8 +646,7 @@ module OctridevNeon
       error_message: 'error_message'
     }.freeze
     REQUIRED_FIELDS = %i[success].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether the test email was sent successfully.

@@ -6,6 +6,7 @@
 module OctridevNeon
   class ActiveRegionsResponse
     include ::Enumerable
+
     FIELDS = {
       regions: 'regions'
     }.freeze
@@ -52,8 +53,7 @@ module OctridevNeon
       geo_long: 'geo_long'
     }.freeze
     REQUIRED_FIELDS = %i[region_id name default geo_lat geo_long].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Cloud region where the resource's Postgres compute and

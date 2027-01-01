@@ -121,16 +121,16 @@ module OctridevNeon
     MARK_MIGRATION_PREPARED = 'mark_migration_prepared'
     UPDATE_CATALOG = 'update_catalog'
     EPC_SYNC = 'epc_sync'
-    VALUES = [
-      'create_compute', 'create_timeline', 'start_compute', 'suspend_compute', 'apply_config',
-      'check_availability', 'delete_timeline', 'create_branch', 'import_data', 'tenant_ignore',
-      'tenant_attach', 'tenant_detach', 'tenant_detach_safekeepers', 'tenant_attach_safekeepers',
-      'tenant_reattach', 'replace_safekeeper', 'disable_maintenance', 'apply_storage_config',
-      'prepare_secondary_pageserver', 'switch_pageserver', 'detach_parent_branch', 'timeline_archive',
-      'timeline_unarchive', 'start_reserved_compute', 'sync_dbs_and_roles_from_compute',
-      'apply_schema_from_branch', 'timeline_mark_invisible', 'timeline_update_protected_config',
-      'prewarm_replica', 'promote_replica', 'set_storage_non_dirty', 'swap_binding_id',
-      'finalize_migration', 'mark_migration_prepared', 'update_catalog', 'epc_sync'
+    VALUES = %w[
+      create_compute create_timeline start_compute suspend_compute apply_config
+      check_availability delete_timeline create_branch import_data tenant_ignore
+      tenant_attach tenant_detach tenant_detach_safekeepers tenant_attach_safekeepers
+      tenant_reattach replace_safekeeper disable_maintenance apply_storage_config
+      prepare_secondary_pageserver switch_pageserver detach_parent_branch timeline_archive
+      timeline_unarchive start_reserved_compute sync_dbs_and_roles_from_compute
+      apply_schema_from_branch timeline_mark_invisible timeline_update_protected_config
+      prewarm_replica promote_replica set_storage_non_dirty swap_binding_id
+      finalize_migration mark_migration_prepared update_catalog epc_sync
     ].freeze
     def self.from_value(value)
       value
@@ -146,8 +146,8 @@ module OctridevNeon
     CANCELLING = 'cancelling'
     CANCELLED = 'cancelled'
     SKIPPED = 'skipped'
-    VALUES = [
-      'scheduling', 'running', 'finished', 'failed', 'error', 'cancelling', 'cancelled', 'skipped'
+    VALUES = %w[
+      scheduling running finished failed error cancelling cancelled skipped
     ].freeze
     def self.from_value(value)
       value

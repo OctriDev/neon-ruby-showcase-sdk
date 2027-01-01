@@ -10,8 +10,7 @@ module OctridevNeon
       code: 'code'
     }.freeze
     REQUIRED_FIELDS = %i[message code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Description of why the plan is not satisfied
@@ -84,8 +83,7 @@ module OctridevNeon
       skip_role_creation: 'skip_role_creation'
     }.freeze
     REQUIRED_FIELDS = %i[jwks_url provider_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URL of the provider's JWKS endpoint used to verify JWTs.
@@ -136,8 +134,7 @@ module OctridevNeon
       protected_branches_only: 'protected_branches_only'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] A list of IP addresses that are allowed to connect
@@ -170,7 +167,7 @@ module OctridevNeon
     GITHUB = 'github'
     DATADOG = 'datadog'
     OPENTELEMETRY = 'opentelemetry'
-    VALUES = ['vercel', 'github', 'datadog', 'opentelemetry'].freeze
+    VALUES = %w[vercel github datadog opentelemetry].freeze
     def self.from_value(value)
       value
     end
@@ -319,7 +316,7 @@ module OctridevNeon
     INFO = 'INFO'
     WARN = 'WARN'
     ERROR = 'ERROR'
-    VALUES = ['INFO', 'WARN', 'ERROR'].freeze
+    VALUES = %w[INFO WARN ERROR].freeze
     def self.from_value(value)
       value
     end
@@ -330,8 +327,7 @@ module OctridevNeon
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Email address of the user to grant project access to.
@@ -496,8 +492,7 @@ module OctridevNeon
       end_time: 'end_time'
     }.freeze
     REQUIRED_FIELDS = %i[weekdays start_time end_time].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_Integer] A list of weekdays when the maintenance window is

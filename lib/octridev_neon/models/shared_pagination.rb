@@ -11,8 +11,7 @@ module OctridevNeon
       cursor: 'cursor'
     }.freeze
     REQUIRED_FIELDS = %i[cursor].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Cursor marking the last item in this response. Pass it

@@ -9,8 +9,7 @@ module OctridevNeon
       key_name: 'key_name'
     }.freeze
     REQUIRED_FIELDS = %i[key_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A user-specified API key name. This value is required when
@@ -87,8 +86,7 @@ module OctridevNeon
       image: 'image'
     }.freeze
     REQUIRED_FIELDS = %i[id name image].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] ID of the user who created this API key

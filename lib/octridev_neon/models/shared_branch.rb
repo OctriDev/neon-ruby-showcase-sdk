@@ -14,8 +14,7 @@ module OctridevNeon
       image: 'image'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Display name of the user who created the branch.
@@ -302,7 +301,7 @@ module OctridevNeon
   module BranchRecoveryInfoDeletionMethod
     USER = 'user'
     TTL = 'ttl'
-    VALUES = ['user', 'ttl'].freeze
+    VALUES = %w[user ttl].freeze
     def self.from_value(value)
       value
     end
@@ -354,8 +353,7 @@ module OctridevNeon
       reason: 'reason'
     }.freeze
     REQUIRED_FIELDS = %i[name reason].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of a restricted action on a branch. `restore`: the

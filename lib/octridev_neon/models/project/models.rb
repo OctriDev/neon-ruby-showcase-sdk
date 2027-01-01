@@ -11,8 +11,7 @@ module OctridevNeon
       applications: 'applications'
     }.freeze
     REQUIRED_FIELDS = %i[applications].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Hash] Map of project IDs to their installed applications. Each key
@@ -45,8 +44,7 @@ module OctridevNeon
       integrations: 'integrations'
     }.freeze
     REQUIRED_FIELDS = %i[integrations].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Hash] Map of project IDs to their associated integration details.

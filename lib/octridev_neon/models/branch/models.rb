@@ -96,8 +96,7 @@ module OctridevNeon
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[type id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Kind of resource the annotation is attached to, for example
@@ -195,6 +194,7 @@ module OctridevNeon
   module AnnotationValueData
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item }
     end
   end
